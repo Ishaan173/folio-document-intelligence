@@ -1,0 +1,1266 @@
+[
+  {
+    "kind": "single",
+    "question": "Where does the Amber tram depart from?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 1,
+        "answer": "Lantern Square",
+        "evidence": "The Amber tram departs from Lantern Square."
+      }
+    ],
+    "id": "Q001"
+  },
+  {
+    "kind": "single",
+    "question": "How frequently does the Amber tram run?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 1,
+        "answer": "14 minutes",
+        "evidence": "The Amber tram runs every 14 minutes."
+      }
+    ],
+    "id": "Q002"
+  },
+  {
+    "kind": "single",
+    "question": "What is the Amber tram fare?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 1,
+        "answer": "27 credits",
+        "evidence": "The Amber tram fare is 27 credits."
+      }
+    ],
+    "id": "Q003"
+  },
+  {
+    "kind": "single",
+    "question": "Where does the Amber tram terminate?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 1,
+        "answer": "Vista Pier",
+        "evidence": "The Amber tram terminates at Vista Pier."
+      }
+    ],
+    "id": "Q004"
+  },
+  {
+    "kind": "single",
+    "question": "Where does the Indigo ferry leave from?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 2,
+        "answer": "Marble Dock",
+        "evidence": "The Indigo ferry leaves from Marble Dock."
+      }
+    ],
+    "id": "Q005"
+  },
+  {
+    "kind": "single",
+    "question": "How long is the Indigo ferry journey?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 2,
+        "answer": "38 minutes",
+        "evidence": "The Indigo ferry journey lasts 38 minutes."
+      }
+    ],
+    "id": "Q006"
+  },
+  {
+    "kind": "single",
+    "question": "What is the Indigo ferry fare?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 2,
+        "answer": "43 credits",
+        "evidence": "The Indigo ferry fare is 43 credits."
+      }
+    ],
+    "id": "Q007"
+  },
+  {
+    "kind": "single",
+    "question": "How many passengers can the Indigo ferry carry?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 2,
+        "answer": "122 passengers",
+        "evidence": "The Indigo ferry carries 122 passengers."
+      }
+    ],
+    "id": "Q008"
+  },
+  {
+    "kind": "single",
+    "question": "Which clinic does the Cedar shuttle serve?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 3,
+        "answer": "West Clinic",
+        "evidence": "The Cedar shuttle serves West Clinic."
+      }
+    ],
+    "id": "Q009"
+  },
+  {
+    "kind": "single",
+    "question": "Which pass is accepted on the Cedar shuttle?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 3,
+        "answer": "Coral Pass",
+        "evidence": "The Cedar shuttle accepts the Coral Pass."
+      }
+    ],
+    "id": "Q010"
+  },
+  {
+    "kind": "single",
+    "question": "What is the Cedar shuttle capacity?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 3,
+        "answer": "19 seats",
+        "evidence": "The Cedar shuttle capacity is 19 seats."
+      }
+    ],
+    "id": "Q011"
+  },
+  {
+    "kind": "single",
+    "question": "Who is the Cedar shuttle operator?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 3,
+        "answer": "Cloud Transit",
+        "evidence": "The Cedar shuttle operator is Cloud Transit."
+      }
+    ],
+    "id": "Q012"
+  },
+  {
+    "kind": "single",
+    "question": "Where are the bicycle lockers?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 4,
+        "answer": "Wren Gate",
+        "evidence": "Bicycle lockers are at Wren Gate."
+      }
+    ],
+    "id": "Q013"
+  },
+  {
+    "kind": "single",
+    "question": "What is the bicycle locker deposit?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 4,
+        "answer": "51 credits",
+        "evidence": "A bicycle locker deposit costs 51 credits."
+      }
+    ],
+    "id": "Q014"
+  },
+  {
+    "kind": "single",
+    "question": "When must cyclists return keys?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 4,
+        "answer": "noon",
+        "evidence": "Cyclists must return keys before noon."
+      }
+    ],
+    "id": "Q015"
+  },
+  {
+    "kind": "single",
+    "question": "Who handles reports of broken locks?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 4,
+        "answer": "Access Desk",
+        "evidence": "Broken locks are reported to the Access Desk."
+      }
+    ],
+    "id": "Q016"
+  },
+  {
+    "kind": "single",
+    "question": "Which platform does the night bus use?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 5,
+        "answer": "16",
+        "evidence": "The night bus uses platform 16."
+      }
+    ],
+    "id": "Q017"
+  },
+  {
+    "kind": "single",
+    "question": "When does night service start?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 5,
+        "answer": "8 September",
+        "evidence": "Night service starts on 8 September."
+      }
+    ],
+    "id": "Q018"
+  },
+  {
+    "kind": "single",
+    "question": "Which pass does the night bus driver check?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 5,
+        "answer": "Lunar Pass",
+        "evidence": "The night bus driver checks the Lunar Pass."
+      }
+    ],
+    "id": "Q019"
+  },
+  {
+    "kind": "single",
+    "question": "Where does the night bus stop?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 5,
+        "answer": "Quarry Hill",
+        "evidence": "The night bus stops at Quarry Hill."
+      }
+    ],
+    "id": "Q020"
+  },
+  {
+    "kind": "single",
+    "question": "Where is the archive located?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 1,
+        "answer": "Saffron Hall",
+        "evidence": "The archive is located in Saffron Hall."
+      }
+    ],
+    "id": "Q021"
+  },
+  {
+    "kind": "single",
+    "question": "What badge do archive visits require?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 1,
+        "answer": "silver badge",
+        "evidence": "Archive visits require a silver badge."
+      }
+    ],
+    "id": "Q022"
+  },
+  {
+    "kind": "single",
+    "question": "When is the archive closed?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 1,
+        "answer": "Tuesdays",
+        "evidence": "The archive closes on Tuesdays."
+      }
+    ],
+    "id": "Q023"
+  },
+  {
+    "kind": "single",
+    "question": "How long do archive tours last?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 1,
+        "answer": "45 minutes",
+        "evidence": "Archive tours last 45 minutes."
+      }
+    ],
+    "id": "Q024"
+  },
+  {
+    "kind": "single",
+    "question": "What is the fiction loan period?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 2,
+        "answer": "21 days",
+        "evidence": "The fiction loan period is 21 days."
+      }
+    ],
+    "id": "Q025"
+  },
+  {
+    "kind": "single",
+    "question": "What is the journal loan period?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 2,
+        "answer": "6 days",
+        "evidence": "The journal loan period is 6 days."
+      }
+    ],
+    "id": "Q026"
+  },
+  {
+    "kind": "single",
+    "question": "How much is the daily overdue fine?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 2,
+        "answer": "4 credits",
+        "evidence": "The overdue fine is 4 credits per day."
+      }
+    ],
+    "id": "Q027"
+  },
+  {
+    "kind": "single",
+    "question": "What is the renewal limit?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 2,
+        "answer": "2 extensions",
+        "evidence": "The renewal limit is 2 extensions."
+      }
+    ],
+    "id": "Q028"
+  },
+  {
+    "kind": "single",
+    "question": "What is the reading room capacity?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 3,
+        "answer": "84 seats",
+        "evidence": "The reading room capacity is 84 seats."
+      }
+    ],
+    "id": "Q029"
+  },
+  {
+    "kind": "single",
+    "question": "When does the reading room open?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 3,
+        "answer": "dawn",
+        "evidence": "The reading room opens at dawn."
+      }
+    ],
+    "id": "Q030"
+  },
+  {
+    "kind": "single",
+    "question": "Who supervises the reading room?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 3,
+        "answer": "Ina Reed",
+        "evidence": "The reading room supervisor is Ina Reed."
+      }
+    ],
+    "id": "Q031"
+  },
+  {
+    "kind": "single",
+    "question": "How many lamps are in the reading room?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 3,
+        "answer": "12 lamps",
+        "evidence": "The reading room has 12 lamps."
+      }
+    ],
+    "id": "Q032"
+  },
+  {
+    "kind": "single",
+    "question": "Which card is needed for digital access?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 4,
+        "answer": "Violet Card",
+        "evidence": "Digital access requires a Violet Card."
+      }
+    ],
+    "id": "Q033"
+  },
+  {
+    "kind": "single",
+    "question": "How many titles does the digital catalogue contain?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 4,
+        "answer": "740 titles",
+        "evidence": "The digital catalogue contains 740 titles."
+      }
+    ],
+    "id": "Q034"
+  },
+  {
+    "kind": "single",
+    "question": "Where is the digital help desk?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 4,
+        "answer": "Maple Annex",
+        "evidence": "The digital help desk is in Maple Annex."
+      }
+    ],
+    "id": "Q035"
+  },
+  {
+    "kind": "single",
+    "question": "When do digital renewals begin?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 4,
+        "answer": "November",
+        "evidence": "Digital renewals begin in November."
+      }
+    ],
+    "id": "Q036"
+  },
+  {
+    "kind": "single",
+    "question": "When does the poetry workshop meet?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 5,
+        "answer": "Fridays",
+        "evidence": "The poetry workshop meets on Fridays."
+      }
+    ],
+    "id": "Q037"
+  },
+  {
+    "kind": "single",
+    "question": "What does the poetry workshop cost?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 5,
+        "answer": "13 credits",
+        "evidence": "The poetry workshop fee is 13 credits."
+      }
+    ],
+    "id": "Q038"
+  },
+  {
+    "kind": "single",
+    "question": "Who is the poetry workshop instructor?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 5,
+        "answer": "Ria Finch",
+        "evidence": "The poetry workshop instructor is Ria Finch."
+      }
+    ],
+    "id": "Q039"
+  },
+  {
+    "kind": "single",
+    "question": "What is the poetry workshop venue?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 5,
+        "answer": "Birch Hall",
+        "evidence": "The poetry workshop venue is Birch Hall."
+      }
+    ],
+    "id": "Q040"
+  },
+  {
+    "kind": "single",
+    "question": "When did the river survey begin?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 1,
+        "answer": "April",
+        "evidence": "The river survey began in April."
+      }
+    ],
+    "id": "Q041"
+  },
+  {
+    "kind": "single",
+    "question": "How are river samples stored?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 1,
+        "answer": "amber glass",
+        "evidence": "River samples are stored in amber glass."
+      }
+    ],
+    "id": "Q042"
+  },
+  {
+    "kind": "single",
+    "question": "How many samples were collected by the river survey team?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 1,
+        "answer": "68 samples",
+        "evidence": "The river survey team collected 68 samples."
+      }
+    ],
+    "id": "Q043"
+  },
+  {
+    "kind": "single",
+    "question": "Who is the river survey leader?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 1,
+        "answer": "Sam Vale",
+        "evidence": "The river survey leader is Sam Vale."
+      }
+    ],
+    "id": "Q044"
+  },
+  {
+    "kind": "single",
+    "question": "How many cranes did the wetland census record?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 2,
+        "answer": "318 cranes",
+        "evidence": "The wetland census recorded 318 cranes."
+      }
+    ],
+    "id": "Q045"
+  },
+  {
+    "kind": "single",
+    "question": "How many ducks did the wetland census record?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 2,
+        "answer": "174 ducks",
+        "evidence": "The wetland census recorded 174 ducks."
+      }
+    ],
+    "id": "Q046"
+  },
+  {
+    "kind": "single",
+    "question": "Where is the wetland lookout?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 2,
+        "answer": "Birch Ridge",
+        "evidence": "The wetland lookout stands on Birch Ridge."
+      }
+    ],
+    "id": "Q047"
+  },
+  {
+    "kind": "single",
+    "question": "Which trail do wetland observers use?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 2,
+        "answer": "blue trail",
+        "evidence": "Wetland observers use the blue trail."
+      }
+    ],
+    "id": "Q048"
+  },
+  {
+    "kind": "single",
+    "question": "How many pear trees does the orchard contain?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 3,
+        "answer": "92",
+        "evidence": "The orchard contains 92 pear trees."
+      }
+    ],
+    "id": "Q049"
+  },
+  {
+    "kind": "single",
+    "question": "How many apple trees does the orchard contain?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 3,
+        "answer": "53",
+        "evidence": "The orchard contains 53 apple trees."
+      }
+    ],
+    "id": "Q050"
+  },
+  {
+    "kind": "single",
+    "question": "Who is the orchard manager?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 3,
+        "answer": "Dina Moss",
+        "evidence": "The orchard manager is Dina Moss."
+      }
+    ],
+    "id": "Q051"
+  },
+  {
+    "kind": "single",
+    "question": "What does orchard irrigation use?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 3,
+        "answer": "rainwater",
+        "evidence": "Orchard irrigation uses rainwater."
+      }
+    ],
+    "id": "Q052"
+  },
+  {
+    "kind": "single",
+    "question": "What area does the solar greenhouse cover?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 4,
+        "answer": "420 square metres",
+        "evidence": "The solar greenhouse covers 420 square metres."
+      }
+    ],
+    "id": "Q053"
+  },
+  {
+    "kind": "single",
+    "question": "What does the greenhouse roof use?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 4,
+        "answer": "recycled glass",
+        "evidence": "The greenhouse roof uses recycled glass."
+      }
+    ],
+    "id": "Q054"
+  },
+  {
+    "kind": "single",
+    "question": "At what temperature does greenhouse ventilation begin?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 4,
+        "answer": "29 degrees",
+        "evidence": "Greenhouse ventilation begins at 29 degrees."
+      }
+    ],
+    "id": "Q055"
+  },
+  {
+    "kind": "single",
+    "question": "What crop grows in the greenhouse?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 4,
+        "answer": "basil",
+        "evidence": "The greenhouse crop is basil."
+      }
+    ],
+    "id": "Q056"
+  },
+  {
+    "kind": "single",
+    "question": "What does the meadow experiment test?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 5,
+        "answer": "soil moisture",
+        "evidence": "The meadow experiment tests soil moisture."
+      }
+    ],
+    "id": "Q057"
+  },
+  {
+    "kind": "single",
+    "question": "How long did the meadow trial last?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 5,
+        "answer": "17 weeks",
+        "evidence": "The meadow trial lasted 17 weeks."
+      }
+    ],
+    "id": "Q058"
+  },
+  {
+    "kind": "single",
+    "question": "Where is the meadow site?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 5,
+        "answer": "Robin Creek",
+        "evidence": "The meadow site is beside Robin Creek."
+      }
+    ],
+    "id": "Q059"
+  },
+  {
+    "kind": "single",
+    "question": "What is the meadow report due date?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 5,
+        "answer": "23 August",
+        "evidence": "The meadow report deadline is 23 August."
+      }
+    ],
+    "id": "Q060"
+  },
+  {
+    "kind": "single",
+    "question": "What key does the design lab use?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 1,
+        "answer": "copper key",
+        "evidence": "The design lab uses a copper key."
+      }
+    ],
+    "id": "Q061"
+  },
+  {
+    "kind": "single",
+    "question": "What is the design lab capacity?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 1,
+        "answer": "34 seats",
+        "evidence": "The design lab capacity is 34 seats."
+      }
+    ],
+    "id": "Q062"
+  },
+  {
+    "kind": "single",
+    "question": "When does the design lab open?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 1,
+        "answer": "Mondays",
+        "evidence": "The design lab opens on Mondays."
+      }
+    ],
+    "id": "Q063"
+  },
+  {
+    "kind": "single",
+    "question": "Where is the design lab?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 1,
+        "answer": "Hazel Tower",
+        "evidence": "The design lab is in Hazel Tower."
+      }
+    ],
+    "id": "Q064"
+  },
+  {
+    "kind": "single",
+    "question": "How many hours of practice does the ceramics course require?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 2,
+        "answer": "15 hours",
+        "evidence": "The ceramics course requires 15 hours of practice."
+      }
+    ],
+    "id": "Q065"
+  },
+  {
+    "kind": "single",
+    "question": "How much clay do ceramics students receive?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 2,
+        "answer": "9 kilograms",
+        "evidence": "Ceramics students receive 9 kilograms of clay."
+      }
+    ],
+    "id": "Q066"
+  },
+  {
+    "kind": "single",
+    "question": "What is the ceramics course fee?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 2,
+        "answer": "77 credits",
+        "evidence": "The ceramics course fee is 77 credits."
+      }
+    ],
+    "id": "Q067"
+  },
+  {
+    "kind": "single",
+    "question": "Who is the ceramics tutor?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 2,
+        "answer": "Anil Park",
+        "evidence": "The ceramics tutor is Anil Park."
+      }
+    ],
+    "id": "Q068"
+  },
+  {
+    "kind": "single",
+    "question": "When does the film festival begin?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 3,
+        "answer": "14 June",
+        "evidence": "The film festival begins on 14 June."
+      }
+    ],
+    "id": "Q069"
+  },
+  {
+    "kind": "single",
+    "question": "What is the film festival venue?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 3,
+        "answer": "Opal Theatre",
+        "evidence": "The film festival venue is Opal Theatre."
+      }
+    ],
+    "id": "Q070"
+  },
+  {
+    "kind": "single",
+    "question": "What is the maximum duration for festival entries?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 3,
+        "answer": "11 minutes",
+        "evidence": "Festival entries must be under 11 minutes."
+      }
+    ],
+    "id": "Q071"
+  },
+  {
+    "kind": "single",
+    "question": "How many members are on the festival jury?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 3,
+        "answer": "7 members",
+        "evidence": "The festival jury has 7 members."
+      }
+    ],
+    "id": "Q072"
+  },
+  {
+    "kind": "single",
+    "question": "What is the camera rental deposit?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 4,
+        "answer": "86 credits",
+        "evidence": "The camera rental deposit is 86 credits."
+      }
+    ],
+    "id": "Q073"
+  },
+  {
+    "kind": "single",
+    "question": "What is the camera rental period?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 4,
+        "answer": "48 hours",
+        "evidence": "The camera rental period is 48 hours."
+      }
+    ],
+    "id": "Q074"
+  },
+  {
+    "kind": "single",
+    "question": "Where are camera batteries kept?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 4,
+        "answer": "drawer 31",
+        "evidence": "Camera batteries are kept in drawer 31."
+      }
+    ],
+    "id": "Q075"
+  },
+  {
+    "kind": "single",
+    "question": "Who is the camera technician?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 4,
+        "answer": "Bo Lane",
+        "evidence": "The camera technician is Bo Lane."
+      }
+    ],
+    "id": "Q076"
+  },
+  {
+    "kind": "single",
+    "question": "When is the poster deadline?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 5,
+        "answer": "19 July",
+        "evidence": "The poster deadline is 19 July."
+      }
+    ],
+    "id": "Q077"
+  },
+  {
+    "kind": "single",
+    "question": "Which ink must each poster use?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 5,
+        "answer": "indigo ink",
+        "evidence": "Each poster must use indigo ink."
+      }
+    ],
+    "id": "Q078"
+  },
+  {
+    "kind": "single",
+    "question": "Where is the poster exhibition held?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 5,
+        "answer": "Ember Gallery",
+        "evidence": "The poster exhibition venue is Ember Gallery."
+      }
+    ],
+    "id": "Q079"
+  },
+  {
+    "kind": "single",
+    "question": "What is the poster prize?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 5,
+        "answer": "250 credits",
+        "evidence": "The poster prize is 250 credits."
+      }
+    ],
+    "id": "Q080"
+  },
+  {
+    "kind": "paired",
+    "question": "What are the fares for the Amber tram and Indigo ferry?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 1,
+        "answer": "27 credits",
+        "evidence": "The Amber tram fare is 27 credits."
+      },
+      {
+        "file": "Transit.pdf",
+        "page": 2,
+        "answer": "43 credits",
+        "evidence": "The Indigo ferry fare is 43 credits."
+      }
+    ],
+    "id": "Q081"
+  },
+  {
+    "kind": "paired",
+    "question": "Compare the Cedar shuttle capacity and the reading room capacity.",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 3,
+        "answer": "19 seats",
+        "evidence": "The Cedar shuttle capacity is 19 seats."
+      },
+      {
+        "file": "Library.pdf",
+        "page": 3,
+        "answer": "84 seats",
+        "evidence": "The reading room capacity is 84 seats."
+      }
+    ],
+    "id": "Q082"
+  },
+  {
+    "kind": "paired",
+    "question": "What are the loan periods for fiction and journals?",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 2,
+        "answer": "21 days",
+        "evidence": "The fiction loan period is 21 days."
+      },
+      {
+        "file": "Library.pdf",
+        "page": 2,
+        "answer": "6 days",
+        "evidence": "The journal loan period is 6 days."
+      }
+    ],
+    "id": "Q083"
+  },
+  {
+    "kind": "paired",
+    "question": "Where are the bicycle lockers and which card is required for digital access?",
+    "gold": [
+      {
+        "file": "Transit.pdf",
+        "page": 4,
+        "answer": "Wren Gate",
+        "evidence": "Bicycle lockers are at Wren Gate."
+      },
+      {
+        "file": "Library.pdf",
+        "page": 4,
+        "answer": "Violet Card",
+        "evidence": "Digital access requires a Violet Card."
+      }
+    ],
+    "id": "Q084"
+  },
+  {
+    "kind": "paired",
+    "question": "How many cranes and ducks did the wetland census record?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 2,
+        "answer": "318 cranes",
+        "evidence": "The wetland census recorded 318 cranes."
+      },
+      {
+        "file": "Ecology.pdf",
+        "page": 2,
+        "answer": "174 ducks",
+        "evidence": "The wetland census recorded 174 ducks."
+      }
+    ],
+    "id": "Q085"
+  },
+  {
+    "kind": "paired",
+    "question": "Give the poetry workshop fee and the ceramics course fee.",
+    "gold": [
+      {
+        "file": "Library.pdf",
+        "page": 5,
+        "answer": "13 credits",
+        "evidence": "The poetry workshop fee is 13 credits."
+      },
+      {
+        "file": "Studio.pdf",
+        "page": 2,
+        "answer": "77 credits",
+        "evidence": "The ceramics course fee is 77 credits."
+      }
+    ],
+    "id": "Q086"
+  },
+  {
+    "kind": "paired",
+    "question": "When are the meadow report and poster deadlines?",
+    "gold": [
+      {
+        "file": "Ecology.pdf",
+        "page": 5,
+        "answer": "23 August",
+        "evidence": "The meadow report deadline is 23 August."
+      },
+      {
+        "file": "Studio.pdf",
+        "page": 5,
+        "answer": "19 July",
+        "evidence": "The poster deadline is 19 July."
+      }
+    ],
+    "id": "Q087"
+  },
+  {
+    "kind": "paired",
+    "question": "Where are the film festival and poster exhibition venues?",
+    "gold": [
+      {
+        "file": "Studio.pdf",
+        "page": 3,
+        "answer": "Opal Theatre",
+        "evidence": "The film festival venue is Opal Theatre."
+      },
+      {
+        "file": "Studio.pdf",
+        "page": 5,
+        "answer": "Ember Gallery",
+        "evidence": "The poster exhibition venue is Ember Gallery."
+      }
+    ],
+    "id": "Q088"
+  },
+  {
+    "kind": "absent",
+    "question": "What is the Amber tram refund policy?",
+    "gold": [],
+    "id": "Q089"
+  },
+  {
+    "kind": "absent",
+    "question": "What is the Indigo ferry operator?",
+    "gold": [],
+    "id": "Q090"
+  },
+  {
+    "kind": "absent",
+    "question": "Who is the night bus driver?",
+    "gold": [],
+    "id": "Q091"
+  },
+  {
+    "kind": "absent",
+    "question": "What is the archive entry fee?",
+    "gold": [],
+    "id": "Q092"
+  },
+  {
+    "kind": "absent",
+    "question": "Who designed the reading room?",
+    "gold": [],
+    "id": "Q093"
+  },
+  {
+    "kind": "absent",
+    "question": "What is the digital catalogue password?",
+    "gold": [],
+    "id": "Q094"
+  },
+  {
+    "kind": "absent",
+    "question": "What is the orchard soil acidity?",
+    "gold": [],
+    "id": "Q095"
+  },
+  {
+    "kind": "absent",
+    "question": "How many eagles did the wetland census record?",
+    "gold": [],
+    "id": "Q096"
+  },
+  {
+    "kind": "absent",
+    "question": "What is the solar greenhouse heating bill?",
+    "gold": [],
+    "id": "Q097"
+  },
+  {
+    "kind": "absent",
+    "question": "When is the film festival deadline?",
+    "gold": [],
+    "id": "Q098"
+  },
+  {
+    "kind": "absent",
+    "question": "What colour is the camera?",
+    "gold": [],
+    "id": "Q099"
+  },
+  {
+    "kind": "absent",
+    "question": "What is the ceramics course venue?",
+    "gold": [],
+    "id": "Q100"
+  }
+]

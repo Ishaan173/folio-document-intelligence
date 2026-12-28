@@ -1,0 +1,20 @@
+# Optional local PostgreSQL only. The application runs on the host.
+services:
+  db:
+    image: postgres:16
+    pull_policy: never
+    environment:
+      POSTGRES_USER: folio
+      POSTGRES_DB: folio
+      POSTGRES_PASSWORD: ${FOLIO_DB_PASSWORD:?Set an explicit local database password}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - folio_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U folio -d folio"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+volumes:
+  folio_pgdata:

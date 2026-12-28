@@ -1,0 +1,130 @@
+{
+  "Transit.pdf": [
+    [
+      "The Amber tram departs from Lantern Square.",
+      "The Amber tram runs every 14 minutes.",
+      "The Amber tram fare is 27 credits.",
+      "The Amber tram terminates at Vista Pier."
+    ],
+    [
+      "The Indigo ferry leaves from Marble Dock.",
+      "The Indigo ferry journey lasts 38 minutes.",
+      "The Indigo ferry fare is 43 credits.",
+      "The Indigo ferry carries 122 passengers."
+    ],
+    [
+      "The Cedar shuttle serves West Clinic.",
+      "The Cedar shuttle accepts the Coral Pass.",
+      "The Cedar shuttle capacity is 19 seats.",
+      "The Cedar shuttle operator is Cloud Transit."
+    ],
+    [
+      "Bicycle lockers are at Wren Gate.",
+      "A bicycle locker deposit costs 51 credits.",
+      "Cyclists must return keys before noon.",
+      "Broken locks are reported to the Access Desk."
+    ],
+    [
+      "The night bus uses platform 16.",
+      "Night service starts on 8 September.",
+      "The night bus driver checks the Lunar Pass.",
+      "The night bus stops at Quarry Hill."
+    ]
+  ],
+  "Library.pdf": [
+    [
+      "The archive is located in Saffron Hall.",
+      "Archive visits require a silver badge.",
+      "The archive closes on Tuesdays.",
+      "Archive tours last 45 minutes."
+    ],
+    [
+      "The fiction loan period is 21 days.",
+      "The journal loan period is 6 days.",
+      "The overdue fine is 4 credits per day.",
+      "The renewal limit is 2 extensions."
+    ],
+    [
+      "The reading room capacity is 84 seats.",
+      "The reading room opens at dawn.",
+      "The reading room supervisor is Ina Reed.",
+      "The reading room has 12 lamps."
+    ],
+    [
+      "Digital access requires a Violet Card.",
+      "The digital catalogue contains 740 titles.",
+      "The digital help desk is in Maple Annex.",
+      "Digital renewals begin in November."
+    ],
+    [
+      "The poetry workshop meets on Fridays.",
+      "The poetry workshop fee is 13 credits.",
+      "The poetry workshop instructor is Ria Finch.",
+      "The poetry workshop venue is Birch Hall."
+    ]
+  ],
+  "Ecology.pdf": [
+    [
+      "The river survey began in April.",
+      "River samples are stored in amber glass.",
+      "The river survey team collected 68 samples.",
+      "The river survey leader is Sam Vale."
+    ],
+    [
+      "The wetland census recorded 318 cranes.",
+      "The wetland census recorded 174 ducks.",
+      "The wetland lookout stands on Birch Ridge.",
+      "Wetland observers use the blue trail."
+    ],
+    [
+      "The orchard contains 92 pear trees.",
+      "The orchard contains 53 apple trees.",
+      "The orchard manager is Dina Moss.",
+      "Orchard irrigation uses rainwater."
+    ],
+    [
+      "The solar greenhouse covers 420 square metres.",
+      "The greenhouse roof uses recycled glass.",
+      "Greenhouse ventilation begins at 29 degrees.",
+      "The greenhouse crop is basil."
+    ],
+    [
+      "The meadow experiment tests soil moisture.",
+      "The meadow trial lasted 17 weeks.",
+      "The meadow site is beside Robin Creek.",
+      "The meadow report deadline is 23 August."
+    ]
+  ],
+  "Studio.pdf": [
+    [
+      "The design lab uses a copper key.",
+      "The design lab capacity is 34 seats.",
+      "The design lab opens on Mondays.",
+      "The design lab is in Hazel Tower."
+    ],
+    [
+      "The ceramics course requires 15 hours of practice.",
+      "Ceramics students receive 9 kilograms of clay.",
+      "The ceramics course fee is 77 credits.",
+      "The ceramics tutor is Anil Park."
+    ],
+    [
+      "The film festival begins on 14 June.",
+      "The film festival venue is Opal Theatre.",
+      "Festival entries must be under 11 minutes.",
+      "The festival jury has 7 members."
+    ],
+    [
+      "The camera rental deposit is 86 credits.",
+      "The camera rental period is 48 hours.",
+      "Camera batteries are kept in drawer 31.",
+      "The camera technician is Bo Lane."
+    ],
+    [
+      "The poster deadline is 19 July.",
+      "Each poster must use indigo ink.",
+      "The poster exhibition venue is Ember Gallery.",
+      "The poster prize is 250 credits."
+    ]
+  ]
+}

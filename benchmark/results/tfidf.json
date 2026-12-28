@@ -1,0 +1,4904 @@
+{
+  "fixture_sha256": "f25217569d499d46bf11d318ad5628c5fa4691074ef86ffe3d62f124eccc7bc2",
+  "retriever": "tfidf",
+  "embedding": null,
+  "model": null,
+  "semantic_min_cosine": 0.5,
+  "python": "3.12.16",
+  "platform": "Linux",
+  "versions": {
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "PyMuPDF": "1.26.6"
+  },
+  "index_ms": 4.812219000029927,
+  "summary": {
+    "n": 100,
+    "answer_correctness": 0.85,
+    "answerable_correctness": 0.8409090909090909,
+    "abstention_accuracy": 0.9166666666666666,
+    "citation_accuracy": 0.8181818181818182,
+    "citation_precision": 0.9425287356321839,
+    "recall_at_5": 0.8409090909090909,
+    "hit_at_1": 0.8295454545454546,
+    "mrr_at_5": 0.8352272727272727,
+    "response_ms": {
+      "mean": 0.6358513099974061,
+      "median": 0.42888149999953384,
+      "p95": 1.7073170000116988
+    },
+    "retrieval_ms": {
+      "mean": 0.6308329699970727,
+      "median": 0.42402450000622594,
+      "p95": 1.7022989999873062
+    },
+    "generation_paths": {
+      "extractive": 100
+    },
+    "correct_by_kind": {
+      "single": 0.825,
+      "paired": 1,
+      "absent": 0.9166666666666666
+    }
+  },
+  "cases": [
+    {
+      "kind": "single",
+      "question": "Where does the Amber tram depart from?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 1,
+          "answer": "Lantern Square",
+          "evidence": "The Amber tram departs from Lantern Square."
+        }
+      ],
+      "id": "Q001",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 1,
+          "quote": "The Amber tram departs from Lantern Square.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.9762099999761631,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 1,
+              "quote": "The Amber tram departs from Lantern Square.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.9843589999718461
+    },
+    {
+      "kind": "single",
+      "question": "How frequently does the Amber tram run?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 1,
+          "answer": "14 minutes",
+          "evidence": "The Amber tram runs every 14 minutes."
+        }
+      ],
+      "id": "Q002",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.47107900002174574,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4762679999998909
+    },
+    {
+      "kind": "single",
+      "question": "What is the Amber tram fare?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 1,
+          "answer": "27 credits",
+          "evidence": "The Amber tram fare is 27 credits."
+        }
+      ],
+      "id": "Q003",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 1,
+          "quote": "The Amber tram fare is 27 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.33685300002161966,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 1,
+              "quote": "The Amber tram fare is 27 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3416510000420203
+    },
+    {
+      "kind": "single",
+      "question": "Where does the Amber tram terminate?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 1,
+          "answer": "Vista Pier",
+          "evidence": "The Amber tram terminates at Vista Pier."
+        }
+      ],
+      "id": "Q004",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 1,
+          "quote": "The Amber tram terminates at Vista Pier.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3189380000208075,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 1,
+              "quote": "The Amber tram terminates at Vista Pier.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3232329999605099
+    },
+    {
+      "kind": "single",
+      "question": "Where does the Indigo ferry leave from?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 2,
+          "answer": "Marble Dock",
+          "evidence": "The Indigo ferry leaves from Marble Dock."
+        }
+      ],
+      "id": "Q005",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 2,
+          "quote": "The Indigo ferry leaves from Marble Dock.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.7279550000021118,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 2,
+              "quote": "The Indigo ferry leaves from Marble Dock.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.7334530000093764
+    },
+    {
+      "kind": "single",
+      "question": "How long is the Indigo ferry journey?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 2,
+          "answer": "38 minutes",
+          "evidence": "The Indigo ferry journey lasts 38 minutes."
+        }
+      ],
+      "id": "Q006",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.5286840000167103,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5335149999723399
+    },
+    {
+      "kind": "single",
+      "question": "What is the Indigo ferry fare?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 2,
+          "answer": "43 credits",
+          "evidence": "The Indigo ferry fare is 43 credits."
+        }
+      ],
+      "id": "Q007",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 2,
+          "quote": "The Indigo ferry fare is 43 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3364479999845571,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 2,
+              "quote": "The Indigo ferry fare is 43 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3408889999718667
+    },
+    {
+      "kind": "single",
+      "question": "How many passengers can the Indigo ferry carry?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 2,
+          "answer": "122 passengers",
+          "evidence": "The Indigo ferry carries 122 passengers."
+        }
+      ],
+      "id": "Q008",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 2,
+          "quote": "The Indigo ferry carries 122 passengers.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.30559399999674497,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 2,
+              "quote": "The Indigo ferry carries 122 passengers.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3096919999734382
+    },
+    {
+      "kind": "single",
+      "question": "Which clinic does the Cedar shuttle serve?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 3,
+          "answer": "West Clinic",
+          "evidence": "The Cedar shuttle serves West Clinic."
+        }
+      ],
+      "id": "Q009",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 3,
+          "quote": "The Cedar shuttle serves West Clinic.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.5179440000233626,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 3,
+              "quote": "The Cedar shuttle serves West Clinic.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5232030000001942
+    },
+    {
+      "kind": "single",
+      "question": "Which pass is accepted on the Cedar shuttle?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 3,
+          "answer": "Coral Pass",
+          "evidence": "The Cedar shuttle accepts the Coral Pass."
+        }
+      ],
+      "id": "Q010",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 3,
+          "quote": "The Cedar shuttle accepts the Coral Pass.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3816789999859793,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 3,
+              "quote": "The Cedar shuttle accepts the Coral Pass.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3861819999997351
+    },
+    {
+      "kind": "single",
+      "question": "What is the Cedar shuttle capacity?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 3,
+          "answer": "19 seats",
+          "evidence": "The Cedar shuttle capacity is 19 seats."
+        }
+      ],
+      "id": "Q011",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 3,
+          "quote": "The Cedar shuttle capacity is 19 seats.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.35700000000815635,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 3,
+              "quote": "The Cedar shuttle capacity is 19 seats.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3612330000350994
+    },
+    {
+      "kind": "single",
+      "question": "Who is the Cedar shuttle operator?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 3,
+          "answer": "Cloud Transit",
+          "evidence": "The Cedar shuttle operator is Cloud Transit."
+        }
+      ],
+      "id": "Q012",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 3,
+          "quote": "The Cedar shuttle operator is Cloud Transit.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.29996600000004037,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 3,
+              "quote": "The Cedar shuttle operator is Cloud Transit.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.304330000005848
+    },
+    {
+      "kind": "single",
+      "question": "Where are the bicycle lockers?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 4,
+          "answer": "Wren Gate",
+          "evidence": "Bicycle lockers are at Wren Gate."
+        }
+      ],
+      "id": "Q013",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 1,
+      "citation_correct": false,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 4,
+          "quote": "Bicycle lockers are at Wren Gate.",
+          "method": "text"
+        },
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 4,
+          "quote": "A bicycle locker deposit costs 51 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.30386000003090885,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 4,
+              "quote": "Bicycle lockers are at Wren Gate.",
+              "method": "text"
+            },
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 4,
+              "quote": "A bicycle locker deposit costs 51 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.30854400000634996
+    },
+    {
+      "kind": "single",
+      "question": "What is the bicycle locker deposit?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 4,
+          "answer": "51 credits",
+          "evidence": "A bicycle locker deposit costs 51 credits."
+        }
+      ],
+      "id": "Q014",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 4,
+          "quote": "A bicycle locker deposit costs 51 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 2.648063999970418,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 4,
+              "quote": "A bicycle locker deposit costs 51 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 2.6537519999578763
+    },
+    {
+      "kind": "single",
+      "question": "When must cyclists return keys?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 4,
+          "answer": "noon",
+          "evidence": "Cyclists must return keys before noon."
+        }
+      ],
+      "id": "Q015",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 4,
+          "quote": "Cyclists must return keys before noon.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.43001599999570317,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 4,
+              "quote": "Cyclists must return keys before noon.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4350430000386041
+    },
+    {
+      "kind": "single",
+      "question": "Who handles reports of broken locks?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 4,
+          "answer": "Access Desk",
+          "evidence": "Broken locks are reported to the Access Desk."
+        }
+      ],
+      "id": "Q016",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.3223899999511559,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3261049999991883
+    },
+    {
+      "kind": "single",
+      "question": "Which platform does the night bus use?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 5,
+          "answer": "16",
+          "evidence": "The night bus uses platform 16."
+        }
+      ],
+      "id": "Q017",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 5,
+          "quote": "The night bus uses platform 16.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.2992739999854166,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 5,
+              "quote": "The night bus uses platform 16.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3032160000202566
+    },
+    {
+      "kind": "single",
+      "question": "When does night service start?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 5,
+          "answer": "8 September",
+          "evidence": "Night service starts on 8 September."
+        }
+      ],
+      "id": "Q018",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 5,
+          "quote": "Night service starts on 8 September.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.5015909999647192,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 5,
+              "quote": "Night service starts on 8 September.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.5081340000051568
+    },
+    {
+      "kind": "single",
+      "question": "Which pass does the night bus driver check?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 5,
+          "answer": "Lunar Pass",
+          "evidence": "The night bus driver checks the Lunar Pass."
+        }
+      ],
+      "id": "Q019",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 5,
+          "quote": "The night bus driver checks the Lunar Pass.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.41421399998853303,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 5,
+              "quote": "The night bus driver checks the Lunar Pass.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4187819999970088
+    },
+    {
+      "kind": "single",
+      "question": "Where does the night bus stop?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 5,
+          "answer": "Quarry Hill",
+          "evidence": "The night bus stops at Quarry Hill."
+        }
+      ],
+      "id": "Q020",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 5,
+          "quote": "The night bus stops at Quarry Hill.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.0360910000031254,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 5,
+              "quote": "The night bus stops at Quarry Hill.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.0428029999616228
+    },
+    {
+      "kind": "single",
+      "question": "Where is the archive located?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 1,
+          "answer": "Saffron Hall",
+          "evidence": "The archive is located in Saffron Hall."
+        }
+      ],
+      "id": "Q021",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 1,
+          "quote": "The archive is located in Saffron Hall.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.6017580000161615,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 1,
+              "quote": "The archive is located in Saffron Hall.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.6069730000035634
+    },
+    {
+      "kind": "single",
+      "question": "What badge do archive visits require?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 1,
+          "answer": "silver badge",
+          "evidence": "Archive visits require a silver badge."
+        }
+      ],
+      "id": "Q022",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 1,
+          "quote": "Archive visits require a silver badge.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.5500159999769494,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 1,
+              "quote": "Archive visits require a silver badge.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5556490000344638
+    },
+    {
+      "kind": "single",
+      "question": "When is the archive closed?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 1,
+          "answer": "Tuesdays",
+          "evidence": "The archive closes on Tuesdays."
+        }
+      ],
+      "id": "Q023",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 1,
+          "quote": "The archive closes on Tuesdays.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.46697099998027625,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 1,
+              "quote": "The archive closes on Tuesdays.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.47203500002979126
+    },
+    {
+      "kind": "single",
+      "question": "How long do archive tours last?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 1,
+          "answer": "45 minutes",
+          "evidence": "Archive tours last 45 minutes."
+        }
+      ],
+      "id": "Q024",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 1.7825019999690994,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.7880899999909161
+    },
+    {
+      "kind": "single",
+      "question": "What is the fiction loan period?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 2,
+          "answer": "21 days",
+          "evidence": "The fiction loan period is 21 days."
+        }
+      ],
+      "id": "Q025",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 2,
+          "quote": "The fiction loan period is 21 days.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.40007500001593144,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 2,
+              "quote": "The fiction loan period is 21 days.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4051729999900999
+    },
+    {
+      "kind": "single",
+      "question": "What is the journal loan period?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 2,
+          "answer": "6 days",
+          "evidence": "The journal loan period is 6 days."
+        }
+      ],
+      "id": "Q026",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 2,
+          "quote": "The journal loan period is 6 days.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.40844699998388023,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 2,
+              "quote": "The journal loan period is 6 days.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.41341100001091036
+    },
+    {
+      "kind": "single",
+      "question": "How much is the daily overdue fine?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 2,
+          "answer": "4 credits",
+          "evidence": "The overdue fine is 4 credits per day."
+        }
+      ],
+      "id": "Q027",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.36923900000829235,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.373685999988993
+    },
+    {
+      "kind": "single",
+      "question": "What is the renewal limit?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 2,
+          "answer": "2 extensions",
+          "evidence": "The renewal limit is 2 extensions."
+        }
+      ],
+      "id": "Q028",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 2,
+          "quote": "The renewal limit is 2 extensions.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.8398999999599255,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 2,
+              "quote": "The renewal limit is 2 extensions.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.8462710000003426
+    },
+    {
+      "kind": "single",
+      "question": "What is the reading room capacity?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 3,
+          "answer": "84 seats",
+          "evidence": "The reading room capacity is 84 seats."
+        }
+      ],
+      "id": "Q029",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 3,
+          "quote": "The reading room capacity is 84 seats.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.6208179999589447,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 3,
+              "quote": "The reading room capacity is 84 seats.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.625974000001861
+    },
+    {
+      "kind": "single",
+      "question": "When does the reading room open?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 3,
+          "answer": "dawn",
+          "evidence": "The reading room opens at dawn."
+        }
+      ],
+      "id": "Q030",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 3,
+          "quote": "The reading room opens at dawn.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.8723849999796585,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 3,
+              "quote": "The reading room opens at dawn.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.8780819999856249
+    },
+    {
+      "kind": "single",
+      "question": "Who supervises the reading room?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 3,
+          "answer": "Ina Reed",
+          "evidence": "The reading room supervisor is Ina Reed."
+        }
+      ],
+      "id": "Q031",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.36670499997626393,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.37065299994765155
+    },
+    {
+      "kind": "single",
+      "question": "How many lamps are in the reading room?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 3,
+          "answer": "12 lamps",
+          "evidence": "The reading room has 12 lamps."
+        }
+      ],
+      "id": "Q032",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 3,
+          "quote": "The reading room has 12 lamps.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.31778400000348483,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 3,
+              "quote": "The reading room has 12 lamps.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.32205200000134937
+    },
+    {
+      "kind": "single",
+      "question": "Which card is needed for digital access?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 4,
+          "answer": "Violet Card",
+          "evidence": "Digital access requires a Violet Card."
+        }
+      ],
+      "id": "Q033",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 1.7022989999873062,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.7073170000116988
+    },
+    {
+      "kind": "single",
+      "question": "How many titles does the digital catalogue contain?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 4,
+          "answer": "740 titles",
+          "evidence": "The digital catalogue contains 740 titles."
+        }
+      ],
+      "id": "Q034",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 4,
+          "quote": "The digital catalogue contains 740 titles.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3951740000047721,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 4,
+              "quote": "The digital catalogue contains 740 titles.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.40047299995649155
+    },
+    {
+      "kind": "single",
+      "question": "Where is the digital help desk?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 4,
+          "answer": "Maple Annex",
+          "evidence": "The digital help desk is in Maple Annex."
+        }
+      ],
+      "id": "Q035",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 4,
+          "quote": "The digital help desk is in Maple Annex.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.344649999988178,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 4,
+              "quote": "The digital help desk is in Maple Annex.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.34884000001511595
+    },
+    {
+      "kind": "single",
+      "question": "When do digital renewals begin?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 4,
+          "answer": "November",
+          "evidence": "Digital renewals begin in November."
+        }
+      ],
+      "id": "Q036",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 4,
+          "quote": "Digital renewals begin in November.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.293991000035021,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 4,
+              "quote": "Digital renewals begin in November.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.29782199999317527
+    },
+    {
+      "kind": "single",
+      "question": "When does the poetry workshop meet?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 5,
+          "answer": "Fridays",
+          "evidence": "The poetry workshop meets on Fridays."
+        }
+      ],
+      "id": "Q037",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 5,
+          "quote": "The poetry workshop meets on Fridays.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.307065999981205,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 5,
+              "quote": "The poetry workshop meets on Fridays.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.3133280000374725
+    },
+    {
+      "kind": "single",
+      "question": "What does the poetry workshop cost?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 5,
+          "answer": "13 credits",
+          "evidence": "The poetry workshop fee is 13 credits."
+        }
+      ],
+      "id": "Q038",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.39783699997997246,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4017480000015894
+    },
+    {
+      "kind": "single",
+      "question": "Who is the poetry workshop instructor?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 5,
+          "answer": "Ria Finch",
+          "evidence": "The poetry workshop instructor is Ria Finch."
+        }
+      ],
+      "id": "Q039",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 5,
+          "quote": "The poetry workshop instructor is Ria Finch.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.34916699996756506,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 5,
+              "quote": "The poetry workshop instructor is Ria Finch.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.35380999997869367
+    },
+    {
+      "kind": "single",
+      "question": "What is the poetry workshop venue?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 5,
+          "answer": "Birch Hall",
+          "evidence": "The poetry workshop venue is Birch Hall."
+        }
+      ],
+      "id": "Q040",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 5,
+          "quote": "The poetry workshop venue is Birch Hall.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.6543729999748393,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 5,
+              "quote": "The poetry workshop venue is Birch Hall.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.6601470000191512
+    },
+    {
+      "kind": "single",
+      "question": "When did the river survey begin?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 1,
+          "answer": "April",
+          "evidence": "The river survey began in April."
+        }
+      ],
+      "id": "Q041",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 1,
+          "quote": "The river survey began in April.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.5154090000019096,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 1,
+              "quote": "The river survey began in April.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5269330000032824
+    },
+    {
+      "kind": "single",
+      "question": "How are river samples stored?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 1,
+          "answer": "amber glass",
+          "evidence": "River samples are stored in amber glass."
+        }
+      ],
+      "id": "Q042",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 1,
+          "quote": "River samples are stored in amber glass.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.37489999999706924,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 1,
+              "quote": "River samples are stored in amber glass.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.37936199998966913
+    },
+    {
+      "kind": "single",
+      "question": "How many samples were collected by the river survey team?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 1,
+          "answer": "68 samples",
+          "evidence": "The river survey team collected 68 samples."
+        }
+      ],
+      "id": "Q043",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 1,
+          "quote": "The river survey team collected 68 samples.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.0021489999871847,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 1,
+              "quote": "The river survey team collected 68 samples.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.0083210000289
+    },
+    {
+      "kind": "single",
+      "question": "Who is the river survey leader?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 1,
+          "answer": "Sam Vale",
+          "evidence": "The river survey leader is Sam Vale."
+        }
+      ],
+      "id": "Q044",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 1,
+          "quote": "The river survey leader is Sam Vale.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.4239740000002712,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 1,
+              "quote": "The river survey leader is Sam Vale.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.428821000014068
+    },
+    {
+      "kind": "single",
+      "question": "How many cranes did the wetland census record?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 2,
+          "answer": "318 cranes",
+          "evidence": "The wetland census recorded 318 cranes."
+        }
+      ],
+      "id": "Q045",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 2,
+          "quote": "The wetland census recorded 318 cranes.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3776940000079776,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 2,
+              "quote": "The wetland census recorded 318 cranes.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.38200400001642265
+    },
+    {
+      "kind": "single",
+      "question": "How many ducks did the wetland census record?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 2,
+          "answer": "174 ducks",
+          "evidence": "The wetland census recorded 174 ducks."
+        }
+      ],
+      "id": "Q046",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 2,
+          "quote": "The wetland census recorded 174 ducks.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3504430000020875,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 2,
+              "quote": "The wetland census recorded 174 ducks.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3550499999960266
+    },
+    {
+      "kind": "single",
+      "question": "Where is the wetland lookout?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 2,
+          "answer": "Birch Ridge",
+          "evidence": "The wetland lookout stands on Birch Ridge."
+        }
+      ],
+      "id": "Q047",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 2,
+          "quote": "The wetland lookout stands on Birch Ridge.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.6539739999880112,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 2,
+              "quote": "The wetland lookout stands on Birch Ridge.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.6593079999674956
+    },
+    {
+      "kind": "single",
+      "question": "Which trail do wetland observers use?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 2,
+          "answer": "blue trail",
+          "evidence": "Wetland observers use the blue trail."
+        }
+      ],
+      "id": "Q048",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 2,
+          "quote": "Wetland observers use the blue trail.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.61254799999233,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 2,
+              "quote": "Wetland observers use the blue trail.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.617553000040516
+    },
+    {
+      "kind": "single",
+      "question": "How many pear trees does the orchard contain?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 3,
+          "answer": "92",
+          "evidence": "The orchard contains 92 pear trees."
+        }
+      ],
+      "id": "Q049",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 3,
+          "quote": "The orchard contains 92 pear trees.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3677889999949002,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 3,
+              "quote": "The orchard contains 92 pear trees.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3718989999583755
+    },
+    {
+      "kind": "single",
+      "question": "How many apple trees does the orchard contain?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 3,
+          "answer": "53",
+          "evidence": "The orchard contains 53 apple trees."
+        }
+      ],
+      "id": "Q050",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 3,
+          "quote": "The orchard contains 53 apple trees.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3032569999845691,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 3,
+              "quote": "The orchard contains 53 apple trees.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3072950000273522
+    },
+    {
+      "kind": "single",
+      "question": "Who is the orchard manager?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 3,
+          "answer": "Dina Moss",
+          "evidence": "The orchard manager is Dina Moss."
+        }
+      ],
+      "id": "Q051",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 3,
+          "quote": "The orchard manager is Dina Moss.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.44603899999628993,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 3,
+              "quote": "The orchard manager is Dina Moss.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.45126099996650737
+    },
+    {
+      "kind": "single",
+      "question": "What does orchard irrigation use?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 3,
+          "answer": "rainwater",
+          "evidence": "Orchard irrigation uses rainwater."
+        }
+      ],
+      "id": "Q052",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 3,
+          "quote": "Orchard irrigation uses rainwater.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.40084700003717444,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 3,
+              "quote": "Orchard irrigation uses rainwater.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4050160000019787
+    },
+    {
+      "kind": "single",
+      "question": "What area does the solar greenhouse cover?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 4,
+          "answer": "420 square metres",
+          "evidence": "The solar greenhouse covers 420 square metres."
+        }
+      ],
+      "id": "Q053",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 2.0713669999850026,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 2.0756600000026992
+    },
+    {
+      "kind": "single",
+      "question": "What does the greenhouse roof use?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 4,
+          "answer": "recycled glass",
+          "evidence": "The greenhouse roof uses recycled glass."
+        }
+      ],
+      "id": "Q054",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 4,
+          "quote": "The greenhouse roof uses recycled glass.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3382139999530409,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 4,
+              "quote": "The greenhouse roof uses recycled glass.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3427109999734057
+    },
+    {
+      "kind": "single",
+      "question": "At what temperature does greenhouse ventilation begin?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 4,
+          "answer": "29 degrees",
+          "evidence": "Greenhouse ventilation begins at 29 degrees."
+        }
+      ],
+      "id": "Q055",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.3866650000077243,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3906029999711791
+    },
+    {
+      "kind": "single",
+      "question": "What crop grows in the greenhouse?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 4,
+          "answer": "basil",
+          "evidence": "The greenhouse crop is basil."
+        }
+      ],
+      "id": "Q056",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.3331409999987045,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3368029999819555
+    },
+    {
+      "kind": "single",
+      "question": "What does the meadow experiment test?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 5,
+          "answer": "soil moisture",
+          "evidence": "The meadow experiment tests soil moisture."
+        }
+      ],
+      "id": "Q057",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 5,
+          "quote": "The meadow experiment tests soil moisture.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3479000000083943,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 5,
+              "quote": "The meadow experiment tests soil moisture.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.35239099997852463
+    },
+    {
+      "kind": "single",
+      "question": "How long did the meadow trial last?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 5,
+          "answer": "17 weeks",
+          "evidence": "The meadow trial lasted 17 weeks."
+        }
+      ],
+      "id": "Q058",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.40475899999137255,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.408936999974685
+    },
+    {
+      "kind": "single",
+      "question": "Where is the meadow site?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 5,
+          "answer": "Robin Creek",
+          "evidence": "The meadow site is beside Robin Creek."
+        }
+      ],
+      "id": "Q059",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 5,
+          "quote": "The meadow site is beside Robin Creek.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.30723899999429705,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 5,
+              "quote": "The meadow site is beside Robin Creek.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3116199999908531
+    },
+    {
+      "kind": "single",
+      "question": "What is the meadow report due date?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 5,
+          "answer": "23 August",
+          "evidence": "The meadow report deadline is 23 August."
+        }
+      ],
+      "id": "Q060",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 5,
+          "quote": "The meadow report deadline is 23 August.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.32799100000602266,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 5,
+              "quote": "The meadow report deadline is 23 August.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3321810000329606
+    },
+    {
+      "kind": "single",
+      "question": "What key does the design lab use?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 1,
+          "answer": "copper key",
+          "evidence": "The design lab uses a copper key."
+        }
+      ],
+      "id": "Q061",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 1,
+          "quote": "The design lab uses a copper key.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.304756999980782,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 1,
+              "quote": "The design lab uses a copper key.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.30871699999579505
+    },
+    {
+      "kind": "single",
+      "question": "What is the design lab capacity?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 1,
+          "answer": "34 seats",
+          "evidence": "The design lab capacity is 34 seats."
+        }
+      ],
+      "id": "Q062",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 1,
+          "quote": "The design lab capacity is 34 seats.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3608619999795337,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 1,
+              "quote": "The design lab capacity is 34 seats.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.36547400003428265
+    },
+    {
+      "kind": "single",
+      "question": "When does the design lab open?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 1,
+          "answer": "Mondays",
+          "evidence": "The design lab opens on Mondays."
+        }
+      ],
+      "id": "Q063",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 1,
+          "quote": "The design lab opens on Mondays.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3515309999784222,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 1,
+              "quote": "The design lab opens on Mondays.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3557809999961137
+    },
+    {
+      "kind": "single",
+      "question": "Where is the design lab?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 1,
+          "answer": "Hazel Tower",
+          "evidence": "The design lab is in Hazel Tower."
+        }
+      ],
+      "id": "Q064",
+      "answer_correct": true,
+      "cited": 4,
+      "valid_citations": 1,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 0.5,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 1,
+          "quote": "The design lab opens on Mondays.",
+          "method": "text"
+        },
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 1,
+          "quote": "The design lab is in Hazel Tower.",
+          "method": "text"
+        },
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 1,
+          "quote": "The design lab capacity is 34 seats.",
+          "method": "text"
+        },
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 1,
+          "quote": "The design lab uses a copper key.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.27850500003978595,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 1,
+              "quote": "The design lab opens on Mondays.",
+              "method": "text"
+            },
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 1,
+              "quote": "The design lab is in Hazel Tower.",
+              "method": "text"
+            },
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 1,
+              "quote": "The design lab capacity is 34 seats.",
+              "method": "text"
+            },
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 1,
+              "quote": "The design lab uses a copper key.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.2827139999794781
+    },
+    {
+      "kind": "single",
+      "question": "How many hours of practice does the ceramics course require?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 2,
+          "answer": "15 hours",
+          "evidence": "The ceramics course requires 15 hours of practice."
+        }
+      ],
+      "id": "Q065",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 2,
+          "quote": "The ceramics course requires 15 hours of practice.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.33290900000793044,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 2,
+              "quote": "The ceramics course requires 15 hours of practice.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3370879999806675
+    },
+    {
+      "kind": "single",
+      "question": "How much clay do ceramics students receive?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 2,
+          "answer": "9 kilograms",
+          "evidence": "Ceramics students receive 9 kilograms of clay."
+        }
+      ],
+      "id": "Q066",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 2,
+          "quote": "Ceramics students receive 9 kilograms of clay.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.5145249999713997,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 2,
+              "quote": "Ceramics students receive 9 kilograms of clay.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5196500000010928
+    },
+    {
+      "kind": "single",
+      "question": "What is the ceramics course fee?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 2,
+          "answer": "77 credits",
+          "evidence": "The ceramics course fee is 77 credits."
+        }
+      ],
+      "id": "Q067",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 2,
+          "quote": "The ceramics course fee is 77 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.31719399999019515,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 2,
+              "quote": "The ceramics course fee is 77 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.32148500002904257
+    },
+    {
+      "kind": "single",
+      "question": "Who is the ceramics tutor?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 2,
+          "answer": "Anil Park",
+          "evidence": "The ceramics tutor is Anil Park."
+        }
+      ],
+      "id": "Q068",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 2,
+          "quote": "The ceramics tutor is Anil Park.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.1273239999809448,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 2,
+              "quote": "The ceramics tutor is Anil Park.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.1337759999605623
+    },
+    {
+      "kind": "single",
+      "question": "When does the film festival begin?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 3,
+          "answer": "14 June",
+          "evidence": "The film festival begins on 14 June."
+        }
+      ],
+      "id": "Q069",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 3,
+          "quote": "The film festival begins on 14 June.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.6225839999842719,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 3,
+              "quote": "The film festival begins on 14 June.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.6280719999836037
+    },
+    {
+      "kind": "single",
+      "question": "What is the film festival venue?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 3,
+          "answer": "Opal Theatre",
+          "evidence": "The film festival venue is Opal Theatre."
+        }
+      ],
+      "id": "Q070",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 3,
+          "quote": "The film festival venue is Opal Theatre.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.4240750000121807,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 3,
+              "quote": "The film festival venue is Opal Theatre.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4289419999849997
+    },
+    {
+      "kind": "single",
+      "question": "What is the maximum duration for festival entries?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 3,
+          "answer": "11 minutes",
+          "evidence": "Festival entries must be under 11 minutes."
+        }
+      ],
+      "id": "Q071",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.3191380000089339,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.32282899996971537
+    },
+    {
+      "kind": "single",
+      "question": "How many members are on the festival jury?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 3,
+          "answer": "7 members",
+          "evidence": "The festival jury has 7 members."
+        }
+      ],
+      "id": "Q072",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 3,
+          "quote": "The festival jury has 7 members.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.32200399999737783,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 3,
+              "quote": "The festival jury has 7 members.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.32622600002696345
+    },
+    {
+      "kind": "single",
+      "question": "What is the camera rental deposit?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 4,
+          "answer": "86 credits",
+          "evidence": "The camera rental deposit is 86 credits."
+        }
+      ],
+      "id": "Q073",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 4,
+          "quote": "The camera rental deposit is 86 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.124274999995123,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 4,
+              "quote": "The camera rental deposit is 86 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.1299459999918327
+    },
+    {
+      "kind": "single",
+      "question": "What is the camera rental period?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 4,
+          "answer": "48 hours",
+          "evidence": "The camera rental period is 48 hours."
+        }
+      ],
+      "id": "Q074",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 4,
+          "quote": "The camera rental period is 48 hours.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.4546870000012859,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 4,
+              "quote": "The camera rental period is 48 hours.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4595920000269871
+    },
+    {
+      "kind": "single",
+      "question": "Where are camera batteries kept?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 4,
+          "answer": "drawer 31",
+          "evidence": "Camera batteries are kept in drawer 31."
+        }
+      ],
+      "id": "Q075",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 4,
+          "quote": "Camera batteries are kept in drawer 31.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.4940659999874697,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 4,
+              "quote": "Camera batteries are kept in drawer 31.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.49914800001715776
+    },
+    {
+      "kind": "single",
+      "question": "Who is the camera technician?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 4,
+          "answer": "Bo Lane",
+          "evidence": "The camera technician is Bo Lane."
+        }
+      ],
+      "id": "Q076",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 4,
+          "quote": "The camera technician is Bo Lane.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.3749780000248393,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 4,
+              "quote": "The camera technician is Bo Lane.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.38000699998974596
+    },
+    {
+      "kind": "single",
+      "question": "When is the poster deadline?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 5,
+          "answer": "19 July",
+          "evidence": "The poster deadline is 19 July."
+        }
+      ],
+      "id": "Q077",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 5,
+          "quote": "The poster deadline is 19 July.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.9393590000286167,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 5,
+              "quote": "The poster deadline is 19 July.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.944732999982989
+    },
+    {
+      "kind": "single",
+      "question": "Which ink must each poster use?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 5,
+          "answer": "indigo ink",
+          "evidence": "Each poster must use indigo ink."
+        }
+      ],
+      "id": "Q078",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 5,
+          "quote": "Each poster must use indigo ink.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.4976480000209449,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 5,
+              "quote": "Each poster must use indigo ink.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5024759999514572
+    },
+    {
+      "kind": "single",
+      "question": "Where is the poster exhibition held?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 5,
+          "answer": "Ember Gallery",
+          "evidence": "The poster exhibition venue is Ember Gallery."
+        }
+      ],
+      "id": "Q079",
+      "answer_correct": false,
+      "cited": 0,
+      "valid_citations": 0,
+      "citation_correct": false,
+      "hit_at_1": false,
+      "recall_at_5": 0.0,
+      "reciprocal_rank_at_5": 0,
+      "hits": [],
+      "retrieval_ms": 0.5250229999660405,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5301350000195271
+    },
+    {
+      "kind": "single",
+      "question": "What is the poster prize?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 5,
+          "answer": "250 credits",
+          "evidence": "The poster prize is 250 credits."
+        }
+      ],
+      "id": "Q080",
+      "answer_correct": true,
+      "cited": 1,
+      "valid_citations": 1,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 5,
+          "quote": "The poster prize is 250 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.29896800003825774,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 5,
+              "quote": "The poster prize is 250 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.30344199996079624
+    },
+    {
+      "kind": "paired",
+      "question": "What are the fares for the Amber tram and Indigo ferry?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 1,
+          "answer": "27 credits",
+          "evidence": "The Amber tram fare is 27 credits."
+        },
+        {
+          "file": "Transit.pdf",
+          "page": 2,
+          "answer": "43 credits",
+          "evidence": "The Indigo ferry fare is 43 credits."
+        }
+      ],
+      "id": "Q081",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 1,
+          "quote": "The Amber tram fare is 27 credits.",
+          "method": "text"
+        },
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 2,
+          "quote": "The Indigo ferry fare is 43 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.8717580000497946,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 1,
+              "quote": "The Amber tram fare is 27 credits.",
+              "method": "text"
+            },
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 2,
+              "quote": "The Indigo ferry fare is 43 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.8783360000043103
+    },
+    {
+      "kind": "paired",
+      "question": "Compare the Cedar shuttle capacity and the reading room capacity.",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 3,
+          "answer": "19 seats",
+          "evidence": "The Cedar shuttle capacity is 19 seats."
+        },
+        {
+          "file": "Library.pdf",
+          "page": 3,
+          "answer": "84 seats",
+          "evidence": "The reading room capacity is 84 seats."
+        }
+      ],
+      "id": "Q082",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 3,
+          "quote": "The Cedar shuttle capacity is 19 seats.",
+          "method": "text"
+        },
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 3,
+          "quote": "The reading room capacity is 84 seats.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.3665000000173677,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 3,
+              "quote": "The Cedar shuttle capacity is 19 seats.",
+              "method": "text"
+            }
+          ]
+        },
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 3,
+              "quote": "The reading room capacity is 84 seats.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.3722909999955846
+    },
+    {
+      "kind": "paired",
+      "question": "What are the loan periods for fiction and journals?",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 2,
+          "answer": "21 days",
+          "evidence": "The fiction loan period is 21 days."
+        },
+        {
+          "file": "Library.pdf",
+          "page": 2,
+          "answer": "6 days",
+          "evidence": "The journal loan period is 6 days."
+        }
+      ],
+      "id": "Q083",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 2,
+          "quote": "The fiction loan period is 21 days.",
+          "method": "text"
+        },
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 2,
+          "quote": "The journal loan period is 6 days.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.4091380000090794,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 2,
+              "quote": "The fiction loan period is 21 days.",
+              "method": "text"
+            },
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 2,
+              "quote": "The journal loan period is 6 days.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.41435600002159845
+    },
+    {
+      "kind": "paired",
+      "question": "Where are the bicycle lockers and which card is required for digital access?",
+      "gold": [
+        {
+          "file": "Transit.pdf",
+          "page": 4,
+          "answer": "Wren Gate",
+          "evidence": "Bicycle lockers are at Wren Gate."
+        },
+        {
+          "file": "Library.pdf",
+          "page": 4,
+          "answer": "Violet Card",
+          "evidence": "Digital access requires a Violet Card."
+        }
+      ],
+      "id": "Q084",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 4,
+          "quote": "Digital access requires a Violet Card.",
+          "method": "text"
+        },
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 4,
+          "quote": "Bicycle lockers are at Wren Gate.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.1428490000184865,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 4,
+              "quote": "Bicycle lockers are at Wren Gate.",
+              "method": "text"
+            }
+          ]
+        },
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 4,
+              "quote": "Digital access requires a Violet Card.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.1488220000046567
+    },
+    {
+      "kind": "paired",
+      "question": "How many cranes and ducks did the wetland census record?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 2,
+          "answer": "318 cranes",
+          "evidence": "The wetland census recorded 318 cranes."
+        },
+        {
+          "file": "Ecology.pdf",
+          "page": 2,
+          "answer": "174 ducks",
+          "evidence": "The wetland census recorded 174 ducks."
+        }
+      ],
+      "id": "Q085",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 2,
+          "quote": "The wetland census recorded 318 cranes.",
+          "method": "text"
+        },
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 2,
+          "quote": "The wetland census recorded 174 ducks.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.4269249999993008,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 2,
+              "quote": "The wetland census recorded 318 cranes.",
+              "method": "text"
+            },
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 2,
+              "quote": "The wetland census recorded 174 ducks.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.43191099996420235
+    },
+    {
+      "kind": "paired",
+      "question": "Give the poetry workshop fee and the ceramics course fee.",
+      "gold": [
+        {
+          "file": "Library.pdf",
+          "page": 5,
+          "answer": "13 credits",
+          "evidence": "The poetry workshop fee is 13 credits."
+        },
+        {
+          "file": "Studio.pdf",
+          "page": 2,
+          "answer": "77 credits",
+          "evidence": "The ceramics course fee is 77 credits."
+        }
+      ],
+      "id": "Q086",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 2,
+          "quote": "The ceramics course fee is 77 credits.",
+          "method": "text"
+        },
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "page": 5,
+          "quote": "The poetry workshop fee is 13 credits.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.9560359999909451,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Library.pdf",
+          "name": "Library.pdf",
+          "items": [
+            {
+              "doc": "Library.pdf",
+              "name": "Library.pdf",
+              "page": 5,
+              "quote": "The poetry workshop fee is 13 credits.",
+              "method": "text"
+            }
+          ]
+        },
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 2,
+              "quote": "The ceramics course fee is 77 credits.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.9618700000260105
+    },
+    {
+      "kind": "paired",
+      "question": "When are the meadow report and poster deadlines?",
+      "gold": [
+        {
+          "file": "Ecology.pdf",
+          "page": 5,
+          "answer": "23 August",
+          "evidence": "The meadow report deadline is 23 August."
+        },
+        {
+          "file": "Studio.pdf",
+          "page": 5,
+          "answer": "19 July",
+          "evidence": "The poster deadline is 19 July."
+        }
+      ],
+      "id": "Q087",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "page": 5,
+          "quote": "The meadow report deadline is 23 August.",
+          "method": "text"
+        },
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 5,
+          "quote": "The poster deadline is 19 July.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.5247420000387137,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Ecology.pdf",
+          "name": "Ecology.pdf",
+          "items": [
+            {
+              "doc": "Ecology.pdf",
+              "name": "Ecology.pdf",
+              "page": 5,
+              "quote": "The meadow report deadline is 23 August.",
+              "method": "text"
+            }
+          ]
+        },
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 5,
+              "quote": "The poster deadline is 19 July.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5331220000357462
+    },
+    {
+      "kind": "paired",
+      "question": "Where are the film festival and poster exhibition venues?",
+      "gold": [
+        {
+          "file": "Studio.pdf",
+          "page": 3,
+          "answer": "Opal Theatre",
+          "evidence": "The film festival venue is Opal Theatre."
+        },
+        {
+          "file": "Studio.pdf",
+          "page": 5,
+          "answer": "Ember Gallery",
+          "evidence": "The poster exhibition venue is Ember Gallery."
+        }
+      ],
+      "id": "Q088",
+      "answer_correct": true,
+      "cited": 2,
+      "valid_citations": 2,
+      "citation_correct": true,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "hits": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 5,
+          "quote": "The poster exhibition venue is Ember Gallery.",
+          "method": "text"
+        },
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "page": 3,
+          "quote": "The film festival venue is Opal Theatre.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 1.6041040000231988,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Studio.pdf",
+          "name": "Studio.pdf",
+          "items": [
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 5,
+              "quote": "The poster exhibition venue is Ember Gallery.",
+              "method": "text"
+            },
+            {
+              "doc": "Studio.pdf",
+              "name": "Studio.pdf",
+              "page": 3,
+              "quote": "The film festival venue is Opal Theatre.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.6102649999538698
+    },
+    {
+      "kind": "absent",
+      "question": "What is the Amber tram refund policy?",
+      "gold": [],
+      "id": "Q089",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.49376200001916004,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.49827599997342986
+    },
+    {
+      "kind": "absent",
+      "question": "What is the Indigo ferry operator?",
+      "gold": [],
+      "id": "Q090",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.35232199996926283,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.3562750000014603
+    },
+    {
+      "kind": "absent",
+      "question": "Who is the night bus driver?",
+      "gold": [],
+      "id": "Q091",
+      "answer_correct": false,
+      "cited": 1,
+      "valid_citations": 0,
+      "hits": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "page": 5,
+          "quote": "The night bus driver checks the Lunar Pass.",
+          "method": "text"
+        }
+      ],
+      "retrieval_ms": 0.7267409999940355,
+      "available": true,
+      "intro": "Offline extractive passages",
+      "groups": [
+        {
+          "doc": "Transit.pdf",
+          "name": "Transit.pdf",
+          "items": [
+            {
+              "doc": "Transit.pdf",
+              "name": "Transit.pdf",
+              "page": 5,
+              "quote": "The night bus driver checks the Lunar Pass.",
+              "method": "text"
+            }
+          ]
+        }
+      ],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.7333350000067185
+    },
+    {
+      "kind": "absent",
+      "question": "What is the archive entry fee?",
+      "gold": [],
+      "id": "Q092",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.46517799995626774,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.4702610000322238
+    },
+    {
+      "kind": "absent",
+      "question": "Who designed the reading room?",
+      "gold": [],
+      "id": "Q093",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.9325340000145843,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.9373899999900459
+    },
+    {
+      "kind": "absent",
+      "question": "What is the digital catalogue password?",
+      "gold": [],
+      "id": "Q094",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.3049630000191428,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.30847799996536196
+    },
+    {
+      "kind": "absent",
+      "question": "What is the orchard soil acidity?",
+      "gold": [],
+      "id": "Q095",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 1.459881000016594,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 1.4686630000255718
+    },
+    {
+      "kind": "absent",
+      "question": "How many eagles did the wetland census record?",
+      "gold": [],
+      "id": "Q096",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.544261000015922,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.5488090000085322
+    },
+    {
+      "kind": "absent",
+      "question": "What is the solar greenhouse heating bill?",
+      "gold": [],
+      "id": "Q097",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 2.354969999998957,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 2.3599040000021887
+    },
+    {
+      "kind": "absent",
+      "question": "When is the film festival deadline?",
+      "gold": [],
+      "id": "Q098",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.48732400000517373,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.491773000021567
+    },
+    {
+      "kind": "absent",
+      "question": "What colour is the camera?",
+      "gold": [],
+      "id": "Q099",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.3795589999526783,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.38342099998089907
+    },
+    {
+      "kind": "absent",
+      "question": "What is the ceramics course venue?",
+      "gold": [],
+      "id": "Q100",
+      "answer_correct": true,
+      "cited": 0,
+      "valid_citations": 0,
+      "hits": [],
+      "retrieval_ms": 0.39403199997423144,
+      "available": false,
+      "intro": "I couldn't find enough evidence in the selected documents.",
+      "groups": [],
+      "claims": [],
+      "note": "",
+      "retriever": "tfidf",
+      "generator": "extractive",
+      "model": "",
+      "response_ms": 0.39768999999978405
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Optional CPU retrieval. Requires a wheel compatible with your OS, ABI and NumPy.
+-r requirements.txt
+faiss-cpu>=1.11,<2
